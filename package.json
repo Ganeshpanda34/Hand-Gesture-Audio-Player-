@@ -1,0 +1,11 @@
+{
+    "name": "day-1-prep",
+    "version": "1.0.0",
+    "private": true,
+    "scripts": {
+        "dev": "concurrently \"cd backend && python -m uvicorn main:app --reload\" \"cd frontend && npm run dev\""
+    },
+    "devDependencies": {
+        "concurrently": "^9.1.0"
+    }
+}
